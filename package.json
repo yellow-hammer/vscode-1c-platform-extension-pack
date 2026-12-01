@@ -34,7 +34,9 @@
     "extensionPack": [
         "yellow-hammer.1c-platform-tools",
         "yellow-hammer.mcp-1c-platform-tools",
-        "1c-syntax.language-1c-bsl"
+        "1c-syntax.language-1c-bsl",
+        "alexkrechik.cucumberautocomplete",
+        "EvilBeaver.oscript-debug"
     ],
     "extensionDependencies": [],
     "scripts": {
