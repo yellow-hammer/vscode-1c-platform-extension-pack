@@ -1,10 +1,10 @@
 # Разработка
 
-Состав пакета расширений см. в [README](README.md).
+Состав пакета приведён в [README](README.md). Перед изменением состава проверьте список требований в [AGENTS.md](AGENTS.md).
 
 ## Предварительные требования
 
-- Node.js 20+
+- Node.js 22 или новее для упаковки VSIX
 - npm 9+
 - VS Code 1.60.0+
 
@@ -16,7 +16,7 @@ git clone https://github.com/yellow-hammer/vscode-1c-platform-extension-pack.git
 cd vscode-1c-platform-extension-pack
 
 # Установите зависимости
-npm install
+npm ci
 ```
 
 ## Сборка расширения
