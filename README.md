@@ -55,6 +55,15 @@ MCP-сервер для запуска команд 1C Platform Tools через
 
 Отладка скриптов OneScript: точки останова, стек вызовов и запуск по F5.
 
+### 6. [DebugMCP](https://github.com/microsoft/DebugMCP)
+
+- **Издатель:** ozzafar
+- **ID расширения:** `ozzafar.debugmcpextension`
+- **Marketplace:** [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ozzafar.debugmcpextension)
+- **Open VSX:** [Open VSX Registry](https://open-vsx.org/extension/ozzafar/debugmcpextension)
+
+С [DebugMCP](https://yellow-hammer.github.io/vscode-1c-platform-tools/ai-mcp#debugmcp) можно попросить агента остановиться в модуле 1С и показать значения переменных. Для подключения откройте **1С: Служебные файлы → Навыки и AI → Настроить MCP для DebugMCP**.
+
 ## Установка
 
 1. Установите пакет расширений из [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=yellow-hammer.1c-platform-extension-pack) или [Open VSX Registry](https://open-vsx.org/extension/yellow-hammer/1c-platform-extension-pack).
@@ -71,6 +80,7 @@ MCP-сервер для запуска команд 1C Platform Tools через
 - **Язык 1С (BSL):** подсветка синтаксиса, BSL Language Server (диагностика, переход к определению, форматирование, автодополнение).
 - **Сценарии Gherkin:** подсветка, форматирование и автодополнение шагов в `.feature`.
 - **Отладка OneScript:** точки останова и запуск скриптов `.os`.
+- **DebugMCP** даёт агенту доступ к точкам останова, стеку вызовов и переменным.
 
 ## Участие в развитии
 
@@ -85,6 +95,7 @@ MCP-сервер для запуска команд 1C Platform Tools через
 - [Language 1C (BSL)](https://github.com/1c-syntax/vsc-language-1c-bsl/issues)
 - [Cucumber (Gherkin) Full Support](https://github.com/alexkrechik/VSCucumberAutoComplete/issues)
 - [OneScript Debug (BSL)](https://github.com/EvilBeaver/OneScript/issues)
+- [DebugMCP](https://github.com/microsoft/DebugMCP/issues)
 
 ## Лицензия
 
